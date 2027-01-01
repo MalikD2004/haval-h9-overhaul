@@ -13,19 +13,33 @@ the Android Auto app, a modified version of Open Headunit (AGPLv3): it is attach
   goes back to the version that worked.
 - "Previous version" on the update screen goes back to the version you had before.
 
-## First install (USB)
+## Which files to download
 
-Over-the-air updates work only after the overhaul firmware is on the car once. To put it on the
-first time:
+- **Your car already has the overhaul:** nothing. The car finds and downloads updates by itself.
+- **Your car still has the factory software:** the USB file of release **OH64**, steps below.
+- The release named `packages` holds the parts that cars download by themselves. Do not download
+  anything from it by hand.
 
-1. Download the newest release's `OHn-soc_update.zip` and `manifest.json` from the Releases page.
+## First install (factory software, USB)
+
+The first install erases all settings, data and installed apps.
+
+1. Download `HAVAL_H9_OH64_USB.zip` from release OH64.
+2. Unzip it and copy everything inside to an empty FAT32 USB stick, so that the `HUTUpdate` folder is
+   at the top.
+3. Read the warning file on the stick first.
+4. With the car running, plug in the stick, open EngMode, then System update, and start the update.
+5. Do not switch off the car or remove the stick until the screen restarts by itself.
+
+After that, newer versions arrive over the internet.
+
+## Update without internet (overhaul already installed)
+
+1. Download `OH64-soc_update.zip` and `manifest.json` from release OH64.
 2. On a FAT32 USB stick, make a folder named `HAVAL_UPDATE` and put both files in it.
 3. Park the car and keep the engine running.
 4. Plug in the stick, open Settings, then "Software update", then "Install from USB".
 5. When it says the update is ready, press "Restart now".
-
-If your car still runs the stock firmware, use the full USB package from the author instead. Do not
-turn the car off during a stock USB update.
 
 ## No warranty
 
@@ -48,18 +62,31 @@ Android Auto، وهو نسخة معدّلة من Open Headunit (برخصة AGPLv
   والسيارة متوقفة. إذا لم يبدأ الإصدار الجديد بشكل صحيح مرتين، تعود السيارة إلى الإصدار الذي كان يعمل.
 - زر "الإصدار السابق" في شاشة التحديث يعيدك إلى الإصدار الذي كان لديك من قبل.
 
-## التثبيت الأول (USB)
+## أي ملف تنزّل؟
 
-تعمل التحديثات عبر الإنترنت فقط بعد تثبيت البرنامج المعدّل على السيارة مرة واحدة. للتثبيت أول مرة:
+- **سيارتك عليها البرنامج المعدّل:** لا شيء. تبحث السيارة عن التحديثات وتنزّلها بنفسها.
+- **سيارتك ما زالت ببرنامج المصنع:** ملف USB من الإصدار **OH64**، والخطوات أدناه.
+- الإصدار المسمّى `packages` يحتوي على الأجزاء التي تنزّلها السيارات بنفسها. لا تنزّل منه شيئاً يدوياً.
 
-1. نزّل الملفين `OHn-soc_update.zip` و`manifest.json` من أحدث إصدار في صفحة الإصدارات.
+## التثبيت الأول (برنامج المصنع، عبر USB)
+
+التثبيت الأول يمسح جميع الإعدادات والبيانات والتطبيقات المثبّتة.
+
+1. نزّل الملف `HAVAL_H9_OH64_USB.zip` من الإصدار OH64.
+2. فكّ ضغطه وانسخ كل ما فيه إلى ذاكرة USB فارغة بنظام FAT32، بحيث يكون مجلد `HUTUpdate` في أعلاها.
+3. اقرأ أولاً ملف التحذير الموجود في الذاكرة.
+4. والسيارة تعمل، صِل الذاكرة وافتح EngMode ثم «تحديث النظام» (System update) وابدأ التحديث.
+5. لا تُطفئ السيارة ولا تنزع الذاكرة حتى تُعيد الشاشة تشغيل نفسها.
+
+بعد ذلك تصل الإصدارات الأحدث عبر الإنترنت.
+
+## التحديث بدون إنترنت (البرنامج المعدّل مثبّت من قبل)
+
+1. نزّل الملفين `OH64-soc_update.zip` و`manifest.json` من الإصدار OH64.
 2. على ذاكرة USB بنظام FAT32، أنشئ مجلداً باسم `HAVAL_UPDATE` وضع فيه الملفين.
 3. أوقف السيارة واترك المحرك يعمل.
 4. صِل الذاكرة، وافتح الإعدادات، ثم "تحديث البرنامج"، ثم "التثبيت من USB".
 5. عندما يظهر أن التحديث جاهز، اضغط "إعادة التشغيل الآن".
-
-إذا كانت سيارتك ما زالت تعمل بالبرنامج الأصلي، فاستخدم حزمة USB الكاملة من المؤلف بدلاً من ذلك. لا تطفئ
-السيارة أثناء تحديث USB الأصلي.
 
 ## بدون ضمان
 
