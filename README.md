@@ -1,9 +1,12 @@
 # HAVAL H9 head unit: overhaul firmware updates
 
 Release files for an unofficial firmware overhaul of the HAVAL H9 head unit (GCC market, Android 8.1).
-This repository holds only the update files that the car downloads. There is no source code here.
+This repository holds the update files that the car downloads. The only source code here is that of
+the Android Auto app, a modified version of Open Headunit (AGPLv3): it is attached to the release as
+`HAVAL_H9_OHn_AndroidAuto_source.zip`. You do not need it to install an update.
 
-- Every release is tested on the author's own car before it is published.
+- Every release is checked on a computer before it is published. Not every release has been tested in
+  a car first.
 - The car checks this page for updates by itself, through the "Software update" screen.
 - The update installs in the background while you drive. The car switches to it only after you
   press "Restart now" while parked. If the new version does not start correctly twice, the car
@@ -35,9 +38,11 @@ cancel your dealer warranty for the head unit.
 # وحدة رأس هافال H9: تحديثات البرنامج المعدّل
 
 ملفات الإصدارات لبرنامج معدّل وغير رسمي لوحدة الرأس في هافال H9 (السوق الخليجي، أندرويد 8.1).
-يحتوي هذا المستودع على ملفات التحديث التي تنزّلها السيارة فقط. لا توجد هنا أي شيفرة مصدرية.
+يحتوي هذا المستودع على ملفات التحديث التي تنزّلها السيارة. الشيفرة المصدرية الوحيدة هنا هي لتطبيق
+Android Auto، وهو نسخة معدّلة من Open Headunit (برخصة AGPLv3)، وتجدها مرفقة بالإصدار باسم
+`HAVAL_H9_OHn_AndroidAuto_source.zip`. لا تحتاج إليها لتثبيت التحديث.
 
-- كل إصدار يُختبر على سيارة المؤلف قبل نشره.
+- يُفحص كل إصدار على الكمبيوتر قبل نشره، لكن ليس كل إصدار مجرَّباً في سيارة قبل النشر.
 - تبحث السيارة عن التحديثات بنفسها من شاشة "تحديث البرنامج".
 - يُثبَّت التحديث في الخلفية أثناء القيادة. لا تنتقل السيارة إليه إلا بعد الضغط على "إعادة التشغيل الآن"
   والسيارة متوقفة. إذا لم يبدأ الإصدار الجديد بشكل صحيح مرتين، تعود السيارة إلى الإصدار الذي كان يعمل.
